@@ -1,6 +1,6 @@
 ---
 layout: poem
-title: "No. 26, pt. 2: Desacordarse"
+title: "No. 26, pt. 3: Desacordarse"
 chapter: ww
 blurb: Lo escribí para cerrar
 order: 26.3
