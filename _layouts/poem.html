@@ -77,4 +77,34 @@ layout: default
       </a>
     </p>
   {% endif %}
+  <script>
+    document.addEventListener("keydown", function(event) {
+      // Don't navigate if the user is typing
+      if (
+        event.target.tagName === "INPUT" ||
+        event.target.tagName === "TEXTAREA" ||
+        event.target.isContentEditable
+      ) {
+        return;
+      }
+  
+      if (event.key === "ArrowLeft") {
+        const previous = document.querySelector(".poem-nav a.prev");
+  
+        if (previous) {
+          event.preventDefault();
+          window.location.href = previous.href;
+        }
+      }
+  
+      if (event.key === "ArrowRight") {
+        const next = document.querySelector(".poem-nav a.next");
+  
+        if (next) {
+          event.preventDefault();
+          window.location.href = next.href;
+        }
+      }
+    });
+  </script>
 </article>

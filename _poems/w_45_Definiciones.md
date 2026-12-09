@@ -2,7 +2,7 @@
 layout: poem
 title: "No. 45: Definiciones"
 chapter: ww
-blurb: Lo escribí en Otoño. PD. Wikipedia es bastamente superior a Gemini
+blurb: Lo escribí en Otoño. PD. Wikipedia es vastamente superior a Gemini
 order: 45
 ---
 
